@@ -7,6 +7,14 @@ A Vetro Shard that serves the USB drive plugged into a Samsung Tizen TV over FTP
 > [!IMPORTANT]
 > This is plain FTP, not FTPS or SFTP — traffic is unencrypted. Anyone on the LAN with the password can read and write the drive. Keep it LAN-only, and change the default `tv` / `tv` credentials before real use.
 
+## Download
+
+The ready-made bundle is attached to the [v0.2.1 release](https://github.com/luciusrockwing/vetro-ftp-server/releases/tag/v0.2.1) — no build step needed:
+
+[ftp-server-0.2.1.vplugin](https://github.com/luciusrockwing/vetro-ftp-server/releases/download/v0.2.1/ftp-server-0.2.1.vplugin) — SHA-256 `16a520a408c2c88980052f613e904da78269674bd0b2e7edceccdc8efefb72df`
+
+Prefer building it yourself? [Build from source](#build-from-source) — the output is byte-for-byte identical.
+
 ## Features
 
 - One FTP user + password; the saved password is stored only as a salted PBKDF2 hash, never as text
