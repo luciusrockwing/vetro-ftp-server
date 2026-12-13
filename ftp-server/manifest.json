@@ -1,0 +1,13 @@
+{
+  "id": "ftp-server",
+  "name": "USB FTP Server",
+  "version": "0.2.1",
+  "apiVersion": 1,
+  "permissions": [],
+  "author": "Hacking Everything",
+  "description": "FTP server for the TV USB drive. Pure Node, no binaries. One user, password stored hashed, passive and active mode, low RAM, /proc/mounts drive detection.",
+  "main": "index.js",
+  "ui": {
+    "label": "FTP"
+  }
+}
