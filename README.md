@@ -104,7 +104,7 @@ from the Vetro repo.
 | `421 Too many failed logins from your address` | the address burned its 10 tries in 5 minutes — stop guessing, wait out the window |
 | `425 No data connection` | passive data port blocked — set a fixed passive range, or use active mode |
 | `550 No USB drive found` | drive not mounted yet (TV just booted) or unplugged — replug, check the mounts line |
-| Files missing / wrong folder | root path wrong — press **Detect USB** to pick the real mount |
+| Files missing / wrong folder | root path wrong — press **Detect USB** and pick the real mount |
 | `421 Too many connections` | max clients cap hit — close an idle client or raise the cap |
 | TV IP changed | DHCP reassignment — reserve the TV's IP in the router |
 | Port 21 in use / refused | something else on the TV binds it — stay on `2121` |
