@@ -9,9 +9,9 @@ A Vetro Shard that serves the USB drive plugged into a Samsung Tizen TV over FTP
 
 ## Download
 
-The ready-made bundle is attached to the [v0.2.1 release](https://github.com/luciusrockwing/vetro-ftp-server/releases/tag/v0.2.1) — no build step needed:
+The ready-made bundle is committed to the repo — no build step, no release page needed:
 
-[ftp-server-0.2.1.vplugin](https://github.com/luciusrockwing/vetro-ftp-server/releases/download/v0.2.1/ftp-server-0.2.1.vplugin) — SHA-256 `16a520a408c2c88980052f613e904da78269674bd0b2e7edceccdc8efefb72df`
+[dist/ftp-server-0.2.1.vplugin](https://raw.githubusercontent.com/luciusrockwing/vetro-ftp-server/main/dist/ftp-server-0.2.1.vplugin) — SHA-256 `16a520a408c2c88980052f613e904da78269674bd0b2e7edceccdc8efefb72df`
 
 Prefer building it yourself? [Build from source](#build-from-source) — the output is byte-for-byte identical.
 
@@ -104,7 +104,7 @@ from the Vetro repo.
 | `421 Too many failed logins from your address` | the address burned its 10 tries in 5 minutes — stop guessing, wait out the window |
 | `425 No data connection` | passive data port blocked — set a fixed passive range, or use active mode |
 | `550 No USB drive found` | drive not mounted yet (TV just booted) or unplugged — replug, check the mounts line |
-| Files missing / wrong folder | root path wrong — press **Detect USB** and pick the real mount |
+| Files missing / wrong folder | root path wrong — press **Detect USB** to pick the real mount |
 | `421 Too many connections` | max clients cap hit — close an idle client or raise the cap |
 | TV IP changed | DHCP reassignment — reserve the TV's IP in the router |
 | Port 21 in use / refused | something else on the TV binds it — stay on `2121` |
